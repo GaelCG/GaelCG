@@ -1,116 +1,92 @@
-<div align="center">
 
-# Hey, I'm Gael Costilla 👋
+  <p align="center">
+    <img width="100%" alt="header" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:7aa2f7&height=220&section=header&text=Gael%20Costilla&fontSize
+  =64&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Backend%20%26%20Cloud%20Engineer&descSize=20&descAlignY=58" />
+  </p>
 
-### Backend & Cloud Engineer · Software Engineering Student
+  <p align="center">
+    <a href="https://github.com/GaelCG">
+      <img alt="typing" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=7AA2F7&center=true&vCenter=true&width=620&lines=Backend+Enginee
+  r+%E2%9A%99%EF%B8%8F;PostgreSQL+%2B+Liquibase+en+producci%C3%B3n+%F0%9F%97%84%EF%B8%8F;APIs+con+Node%2C+TypeScript+y+.NET+%F0%9F%9A%80;Docker+%C2%B7+Kubernetes+%C2%B7+Cloud+%E2%98
+  %81%EF%B8%8F;Competitive+Programmer+%F0%9F%A7%A0" />
+    </a>
+  </p>
 
-<p>
-  <a href="https://www.linkedin.com/in/gael-costilla-garcia-970497321">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-</p>
+  <p align="center">
+    <a href="https://www.linkedin.com/in/gael-costilla-garcia-970497321"><img alt="LinkedIn"
+  src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+    <a href="mailto:gaelcostila@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+    <a href="https://codeforces.com/profile/Darkloop27"><img alt="Codeforces"
+  src="https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" /></a>
+    <img alt="views" src="https://komarev.com/ghpvc/?username=GaelCG&style=for-the-badge&color=7aa2f7&label=PROFILE+VIEWS" />
+  </p>
 
-</div>
+  ---
 
-<img align="right" alt="Coding" width="350" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif">
+  ## 👨‍💻 About Me
 
-## 👨‍💻 About Me
+  ```ts
+  const gael = {
+    role: "Backend & Cloud Engineer",
+    education: "Computer Systems Engineering Student",
+    currently: [
+      "Designing PostgreSQL schemas for manufacturing operations",
+      "Versioned DB migrations with Liquibase from a central DDL repo",
+    ],
+    building: ["REST APIs", "database-driven apps", "scalable backends"],
+    learning: ["System Design", "Kubernetes", "Cloud Architecture"],
+    funFact: "I solve competitive programming problems in C++ for fun 🧠",
+  };
+  ```
 
-I'm a Computer Systems Engineering student focused on **Backend Engineering, Cloud Computing and Software Architecture**.
+  ## 🛠️  Tech Stack
 
-I enjoy building **APIs, scalable systems and database-driven applications**.
+  <p align="center">
+    <a href="https://skillicons.dev">
+      <img alt="stack" src="https://skillicons.dev/icons?i=ts,js,python,cpp,nodejs,express,dotnet,postgres,mysql,docker,kubernetes,gcp,aws,githubactions,react,vite,tailwind,git,post
+  man,linux&perline=10&theme=dark" />
+    </a>
+  </p>
 
-- 🔭 Building backend & full-stack applications
-- 🌱 Learning TypeScript, System Design & Cloud Architecture
-- ☁️ Interested in Docker, Kubernetes & Distributed Systems
-- 🧠 Competitive Programming enthusiast
+  ## 🚀 Featured Projects
 
-<br clear="right"/>
+  <p align="center">
+    <a href="https://github.com/GaelCG/camper-bot-profile-api">
+      <img alt="camper-bot-profile-api"
+  src="https://github-readme-stats.vercel.app/api/pin/?username=GaelCG&repo=camper-bot-profile-api&theme=tokyonight&hide_border=true&border_radius=12" />
+    </a>
+    <a href="https://github.com/GaelCG/NOMBRE_REPO_2">
+      <img alt="project 2" src="https://github-readme-stats.vercel.app/api/pin/?username=GaelCG&repo=NOMBRE_REPO_2&theme=tokyonight&hide_border=true&border_radius=12" />
+    </a>
+  </p>
 
----
+  ## 📊 GitHub Stats
 
-# 🛠️ Tech Stack
+  <p align="center">
+    <img height="165" alt="stats"
+  src="https://github-readme-stats.vercel.app/api?username=GaelCG&show_icons=true&theme=tokyonight&hide_border=true&border_radius=12&include_all_commits=true&count_private=true" />
+    <img height="165" alt="top langs" src="https://github-readme-stats.vercel.app/api/top-langs/?username=GaelCG&layout=compact&theme=tokyonight&hide_border=true&border_radius=12"
+  />
+  </p>
 
-### 💻 Languages
+  <p align="center">
+    <img alt="streak" src="https://streak-stats.demolab.com?user=GaelCG&theme=tokyonight&hide_border=true&border_radius=12" />
+  </p>
 
-<p>
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />
-</p>
+  <p align="center">
+    <img width="100%" alt="activity" src="https://github-readme-activity-graph.vercel.app/graph?username=GaelCG&theme=tokyo-night&hide_border=true&area=true&radius=12" />
+  </p>
 
-### ⚙️ Backend
+  ## 🐍 Contribution Snake
 
-<p>
-<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
-<img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" />
-<img src="https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" />
-</p>
+  <p align="center">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GaelCG/GaelCG/output/github-snake-dark.svg" />
+      <img alt="snake" src="https://raw.githubusercontent.com/GaelCG/GaelCG/output/github-snake.svg" />
+    </picture>
+  </p>
 
-### 🗄️ Databases
-
-<p>
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
-</p>
-
-### ☁️ Cloud & DevOps
-
-<p>
-<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
-<img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" />
-<img src="https://img.shields.io/badge/Google%20Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" />
-<img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white" />
-<img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" />
-</p>
-
-### 🌐 Frontend
-
-<p>
-<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-<img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" />
-<img src="https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" />
-</p>
-
-### 🔧 Tools
-
-<p>
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-<img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" />
-<img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
-</p>
-
----
-
-# 🚀 Featured Projects
-
-<a href="https://github.com/GaelCG">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=GaelCG&repo=camper-bot-profile-api&theme=tokyonight&hide_border=true" />
-</a>
-
-<a href="https://github.com/GaelCG">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=GaelCG&repo=YOUR_PROJECT&theme=tokyonight&hide_border=true" />
-</a>
-
----
-
-# 📊 GitHub
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=GaelCG&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=GaelCG&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
-
----
-
-<div align="center">
-
-### Let's build something 🚀
-
-<a href="https://www.linkedin.com/in/gael-costilla-garcia-970497321">
-  <img src="https://img.shields.io/badge/LinkedIn-Gael%20Costilla-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-
-</div>
+  <!-- FOOTER -->
+  <p align="center">
+    <img width="100%" alt="footer" src="https://capsule-render.vercel.app/api?type=waving&color=0:7aa2f7,50:302b63,100:0f0c29&height=120&section=footer" />
+  </p>
