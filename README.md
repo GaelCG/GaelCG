@@ -41,25 +41,6 @@ const gael = {
 
 <br clear="right" />
 
-<!-- ═══════════════════════════ HOW I BUILD ═══════════════════════════ -->
-<h2>🏗️ How I Build</h2>
-
-```mermaid
-flowchart LR
-    U([👤 Client]) -->|HTTPS| G[🌐 REST API<br/>Node · Express · .NET]
-    G --> V{🔐 Auth &<br/>Validation}
-    V --> S[⚙️ Services<br/>Business logic]
-    S --> DB[(🐘 PostgreSQL)]
-    L[📜 Liquibase<br/>versioned migrations] -.->|schema| DB
-    CI[🤖 GitHub Actions] -->|build & test| D[🐳 Docker]
-    D -->|deploy| K[☸️ Kubernetes · ☁️ Cloud]
-    K -.runs.- G
-
-    classDef box fill:#1a1b27,stroke:#7aa2f7,color:#c0caf5;
-    classDef db fill:#1a1b27,stroke:#9ece6a,color:#c0caf5;
-    class U,G,V,S,L,CI,D,K box;
-    class DB db;
-```
 
 <details>
 <summary><b>🎮 Achievements &amp; fun facts (click me)</b></summary>
